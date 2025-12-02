@@ -67,8 +67,8 @@ section .infos{
 }
 .info{
     padding:var(--space-md) var(--space-lg);
-    border: 1px solid var(--border--primary-color);
-    border-radius: var(--border-radius-lg);
+    /* border: 1px solid var(--border--primary-color);
+    border-radius: var(--border-radius-lg); */
 }
 
 .board{
@@ -77,14 +77,14 @@ section .infos{
     /* width: 500px;  */
     display: grid;
     flex-grow: 1;
-    grid-template-columns: repeat(auto-fill, minmax(30px,1fr));
-    grid-template-rows: repeat(auto-fill,minmax(30px,1fr));
+    grid-template-columns: repeat(auto-fill, minmax(80px,1fr));
+    grid-template-rows: repeat(auto-fill,minmax(80px,1fr));
 }
 
 .block{
     border: 1px solid var(--border--primary-color);
-    height: 30px;
-    width: 30px;
+    /* height: 30px;
+    width: 30px; */
 
 
 }
